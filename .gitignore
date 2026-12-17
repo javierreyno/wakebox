@@ -1,0 +1,22 @@
+# Recreated by ESP-IDF and the component manager.
+/build/
+/managed_components/
+/sdkconfig
+/sdkconfig.old
+/sdkconfig.bak
+/.cache/
+
+# Local files and device images. Keep dependencies.lock under version control.
+*.swp
+*.swo
+*~
+*.bin
+*.elf
+*.map
+*.log
+__pycache__/
+.env
+.env.*
+!.env.example
+secrets.h
+*.key
